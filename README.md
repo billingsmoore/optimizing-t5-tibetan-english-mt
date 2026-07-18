@@ -45,6 +45,10 @@ ablation.
 - [tibetan-translation-datasets](https://github.com/billingsmoore/tibetan-translation-datasets) —
   broader dataset creation/curation/formatting work, including the domain-tagging notebooks
   duplicated in `data-curation/` above
+- [SimpleTranslationUI](https://github.com/billingsmoore/SimpleTranslationUI) — a Gradio app (also
+  deployed as a [Hugging Face Space](https://huggingface.co/spaces/billingsmoore/SimpleTranslationUI))
+  that uses `mlotsawa-ground-base` as its free local-CPU translation backend, a real downstream
+  application of this work
 
 ## Citation
 
